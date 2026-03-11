@@ -1,0 +1,17 @@
+.row {
+    display: flex;
+    /* justify-content: space-around; */
+    flex-wrap: wrap;
+}
+.box{
+    margin: 5px;
+    padding: 5px;
+    border:1px solid gray;
+    border-radius: 5px;
+    
+}
+header, footer {
+    background-color: #8c1b1b;
+    text-align: center;
+    color: white;
+}
